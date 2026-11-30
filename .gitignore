@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# build output
+build/
+dist/
+*.spec
+
+# never commit game data
+*.psarc
+*.wad_ps3
+*.gtf
+*.self
+*.elf
+*.sprx
+*.iso
+*.pkg
+*.rap
+EBOOT.BIN
+xbox_buttons_backup/

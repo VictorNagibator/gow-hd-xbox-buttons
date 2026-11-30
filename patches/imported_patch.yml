@@ -1,0 +1,37 @@
+Version: 1.2
+
+PPU-23ce02a466f9c6b601308f00194e8da80cfad97a:
+  "Xbox button prompts (A/B/X/Y, LB/RB/LT/RT/LS/RS)":
+    Games:
+      "God of War® Collection":
+        BCES00791: [ 01.01 ]
+    Author: "gow-hd-xbox-buttons"
+    Notes: "Game-select menu: Xbox A instead of the cross. Needs the files from the gow-hd-xbox-buttons installer."
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x001ab698, 0x582f0000 ] # default image folder "" -> "X/"
+      - [ be32, 0x000123c4, 0x83a28164 ] # use it for every system language
+
+PPU-e8e29268437430a42b01ccbdea814560150bc037:
+  "Xbox button prompts (A/B/X/Y, LB/RB/LT/RT/LS/RS)":
+    Games:
+      "God of War: HD":
+        BCES00791: [ 01.01 ]
+    Author: "gow-hd-xbox-buttons"
+    Notes: "Xbox prompts in God of War. Needs the files from the gow-hd-xbox-buttons installer."
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x00035398, 0x38600058 ] # UI language letter -> X
+      - [ be32, 0x0003539c, 0x4e800020 ] # blr
+
+PPU-13e4d424f118d4305110d0218be9e8fa3fa27a87:
+  "Xbox button prompts (A/B/X/Y, LB/RB/LT/RT/LS/RS)":
+    Games:
+      "God of War: II HD":
+        BCES00791: [ 01.01 ]
+    Author: "gow-hd-xbox-buttons"
+    Notes: "Xbox prompts in God of War II. Needs the files from the gow-hd-xbox-buttons installer."
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x000443e0, 0x38600058 ] # UI language letter -> X
+      - [ be32, 0x000443e4, 0x4e800020 ] # blr
