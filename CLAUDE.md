@@ -7,8 +7,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 A Python 3.8+ (Tkinter + Pillow) installer that swaps PlayStation button prompts for Xbox ones in
 God of War Collection, **only the EU disc `BCES00791` with update 01.01**, running in RPCS3. It
 builds everything from the user's own game files, and the repo must never contain game data. The
-main target is the English version; the Russian fan translation must keep working too. The README,
-code comments and UI text are all in English.
+main target is the English version. Fonts from fan translations that move the Latin glyphs must
+keep working too (see `fontmatch.py`). The README, code comments and UI text are all in English.
 
 ## Code standards
 
@@ -83,10 +83,3 @@ modified. Keep that invariant: never overwrite original archive entries.
 
 `installer.py` is the single entry point used by both `gui.py` and `main.py`. It handles version
 checks (BCES00791 only), ISO extraction, backups, verification and uninstall.
-
-## Local environment notes
-
-- The parent folder (`E:\Games\GOW 1-2`) holds the user's game copies, RPCS3 and scratch work.
-  None of it belongs in the repo.
-- The GitHub repo is private (`VictorNagibator/gow-hd-xbox-buttons`), and releases attach the
-  built exe.

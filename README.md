@@ -26,7 +26,7 @@ the game uses the original files again.
 ## Requirements
 
 - **God of War Collection, European disc version `BCES00791`**, as an extracted game folder or a
-  **decrypted** ISO. English is the main target; the Russian fan translation is supported too.
+  **decrypted** ISO.
 - **Update 01.01** installed in RPCS3 (the PPU patch addresses are for this version).
 - RPCS3 (any recent build).
 - About 150 MB of free space next to the game (300 MB more, plus the game size, when extracting an ISO).
@@ -119,10 +119,8 @@ Build the Windows executable: `build_exe.bat` (uses PyInstaller).
 
 ## Tested
 
-- BCES00791 with update 01.01 in RPCS3 0.0.43, with the Russian fan translation: both games and
-  the menu were checked in play (prompts, menus, QTEs, grab prompt, shoulder buttons).
-- The interface patches were also run on the untouched stock language files (same layout as the
-  English ones). Reports from players of the English version are welcome.
+- BCES00791 (English) with update 01.01 in RPCS3 0.0.43: both games and the game-select menu
+  (prompts, menus, QTEs, grab prompt, shoulder buttons).
 
 ## Credits
 

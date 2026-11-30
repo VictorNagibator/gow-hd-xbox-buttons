@@ -74,8 +74,11 @@ def candidates(game_dir=None):
 
 
 def is_rpcs3(path):
+    """True if `path` looks like an RPCS3 folder.  A 'patches' folder alone is not enough: this
+    project's own source tree has one too (patches/imported_patch.yml), and auto-detection
+    walking up from a game folder must not mistake it for the emulator."""
     return bool(path) and os.path.isdir(path) and any(os.path.exists(os.path.join(path, n)) for n in
-                                                      ('rpcs3.exe', 'patches', 'config.yml', 'config', 'dev_hdd0'))
+                                                      ('rpcs3.exe', 'config.yml', 'config', 'dev_hdd0'))
 
 
 def patch_file(rpcs3_dir):
